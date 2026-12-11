@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KR NEXVANTA</title>
+    <script>
+      // SPA deep-link fallback for static hosting (GitHub Pages): remember
+      // the requested path and bounce to the app root; index.html restores
+      // it with history.replaceState. On *.github.io project sites the
+      // app root is /<repo>/; on custom domains it is /.
+      sessionStorage.setItem('spa:redirect', location.pathname + location.search + location.hash);
+      var segments = location.pathname.split('/').filter(Boolean);
+      var root = location.hostname.endsWith('github.io') && segments.length > 0
+        ? '/' + segments[0] + '/'
+        : '/';
+      location.replace(root);
+    </script>
+  </head>
+  <body></body>
+</html>
