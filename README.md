@@ -6,7 +6,7 @@ database, no migrations and no secrets**. Source code lives in the
 private repository krtech786/kr-nexvanta-multiclient-binary (not
 published here).
 
-Built from source commit f154067f9991bfacf143ff1765909e9c20684001 by the operator publish
+Built from source commit 4e2e63c54e7733deab1d74d2ce14b4050c88a959 by the operator publish
 script (scripts/publish-pages.sh). Backend/API must be hosted
 separately and configured via VITE_API_BASE_URL at build time; without
 it this site shows an explicit static-preview notice and sign-in is
